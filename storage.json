@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "task": "Learn Go Interfaces",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "task": "Build a Gin Server",
+    "completed": true
+  }
+]
